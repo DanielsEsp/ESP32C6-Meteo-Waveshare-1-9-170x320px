@@ -89,12 +89,12 @@ void affiche_datas() {
   lcd.setCursor(223, 30); lcd.print(bufRess);
   snprintf(bufHum, sizeof(bufHum), "%3d", (unsigned)lroundf(humidite));
   lcd.setCursor(223, 70); lcd.print(bufHum);
-  snprintf(bufVent, sizeof(bufVent), "%5.1f", "%5.1f", ventVitesse);
+  snprintf(bufVent, sizeof(bufVent), "%5.1f", ventVitesse);
   lcd.setCursor(185, 120); lcd.print(bufVent);
   directionPointeur = (int)((ventDirection + 22.5f) / 45.0f) % 8;
-  sprintf(buf_Direct, "Dir: %s", directionNom[directionPointeur]);
-  lcd.setFont(&textes); lcd.setCursor(205, 148); 
-  lcd.print("Direction "); lcd.print(directionNom[directionPointeur]);
+  snprintf(bufDirect, sizeof(bufDirect), directionNom[directionPointeur]);
+  lcd.setFont(&textes); lcd.setCursor(210, 148); 
+  lcd.print("Direct. "); lcd.print(directionNom[directionPointeur]);
 
   lcd.setFont(&unites); lcd.setCursor(290,   0); lcd.print("O");
   lcd.setFont(&textes); lcd.setCursor(300,   0); lcd.print("C");
