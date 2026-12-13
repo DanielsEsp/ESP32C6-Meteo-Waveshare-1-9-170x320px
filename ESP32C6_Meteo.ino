@@ -17,8 +17,8 @@
 #include <U8g2lib.h>
 
 // ── WiFi ─────────────────────────────────────────────────────
-const char* WIFI_SSID     = "Bbox-E295749E-2,4GHz";
-const char* WIFI_PASSWORD = "Mb&2427242711";
+const char* WIFI_SSID     = "SSID";
+const char* WIFI_PASSWORD = "PASS";
 
 // ── Localisation ─────────────────────────────────────────────
 const float LATITUDE   =  48.5734;
